@@ -1,5 +1,3 @@
-![circuit image](USB-Serial-Telnet.sch.png)
-
 <p align="center">
   <img src="USB-Serial-Telnet.sch.png" />
 </p>
