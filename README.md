@@ -2,7 +2,7 @@
   <img src="USB-Serial-Telnet.sch.png" />
 </p>
 
-This circuit provides both a USB and a telnet interface to a serial port. It was originally created to allow me to connect to my MGH80 single board computer. It could be used for anything that has a TTL serial port on it (tested on an MFJ TNC1278). Bear in mind that the ESP8266 is a 3.3 volt device and so appropriate level shifting will be required. For a 5V TTL interface the circuit diagram found here will suffice. For a 12V device you'll need something a little better.
+This circuit provides both a USB and a telnet interface to a serial port. It was originally created to allow me to connect to my <a href=https://mygeekyhobby.com/2026/03/07/mgh-80-the-arduino-of-the-80s/">MGH80</a> single board computer. It could be used for anything that has a TTL serial port on it (tested on an MFJ TNC1278). Bear in mind that the ESP8266 is a 3.3 volt device and so appropriate level shifting will be required. For a 5V TTL interface the circuit diagram found here will suffice. For a 12V device you'll need something a little better.
 
 The firmware for the ESP8266 also has an NPN transistor on it.  The purpose of the NPN is to pull the reset line on the attached device after 5 minutes of incoming inactivity. In my case I envisioned putting the MGH80 online for anyone to use. Likely the MGH80 would be abandoned by the user and left in an unknown condition.
 The reset will put the computer back into the Monitor ROM interface.
