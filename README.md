@@ -12,3 +12,5 @@ Be aware that there is no throttling of speed when pasting instructions into the
 To use this device, telnet to the IP address issued to it by your DHCP server. Alternatively one can connect to the serial device this interface is attached to via the USB port that the D1 creates eg /dev/ttyUSB0 (or COM1 etc). 
 
 The welcome screen appears only when the ESP8266 is reset.
+
+Schematic and PCB files in Eagle format (one day I'll learn KiCAD!).
